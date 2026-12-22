@@ -5,7 +5,7 @@ offering plus English entertainment channels available in India, built from
 [iptv-org](https://github.com/iptv-org/iptv)'s playlists plus additional working
 channels found in community lists around the web.
 
-**Last verified: 2026-09-30 · 99 channels** (28 added, 14 dead links pruned/re-pointed this round)
+**Last verified: 2026-09-30 · 101 channels** (30 added, 14 dead links pruned/re-pointed this round)
 
 ## 📺 Playlist URL
 
@@ -38,8 +38,14 @@ https://cdn.jsdelivr.net/gh/binief/iptv-url@main/malayalam.m3u
 | English Movies | 3 — **HBO**, **Movies Now**, Sony PIX HD |
 | English News | 6 — **CNN News18**, **NDTV 24x7**, **India Today**, **WION**, **News9 Live**, **DD India** |
 | English Infotainment | 1 — Sony BBC Earth HD |
-| Kids (India) | 1 — Sony Yay! |
+| Kids (India) | 3 — **Kochu TV**, **Sony Yay!**, **ETV Bal Bharat** — all carry Malayalam audio |
 | Sports (India) | 3 — Sony Sports Ten 1 HD, Ten 5, Ten 5 HD |
+
+**Kids channels with Malayalam audio:** Kochu TV is Sun Network's dedicated Malayalam
+kids channel. Sony Yay! has an official Malayalam audio feed (since 2018) alongside
+Hindi/Tamil/Telugu/Kannada and more. ETV Bal Bharat is a multi-audio channel with 11
+language tracks including Malayalam. All three links are India-geo and were taken from
+actively maintained community lists (they can't be verified from outside India).
 
 Bold = new this round. The English/Kids/Sports entries are India-market channels with
 multi-language audio (several Sony sports/kids feeds carry Malayalam commentary);
@@ -78,9 +84,9 @@ New Media Channel, Flowers TV (India), Zee Keralam, Asianet Plus, Surya TV (old 
 plus all geo-blocked/expired Malaysian channels that iptv-org files under the Malayalam
 language code (DidikTV KPM, meWATCH, NTV7, RTM Parlimen, SelangorTV).
 
-Also removed this round: the old ETV Bal Bharat / Nickelodeon / Sonic kids links
-(BDIX server now returns errors — replaced by Sony Yay!), and Thanima
-(old link dead, no working replacement found).
+Also removed this round: the old Nickelodeon / Sonic kids links (BDIX server now
+returns errors) — ETV Bal Bharat was re-added from a different, maintained source,
+and Sony Yay! plus Kochu TV were added to the Kids group.
 Kaumudy TV and Kannur Vision returned to the playlist with new working links.
 
 ## Notes

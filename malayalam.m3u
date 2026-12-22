@@ -222,9 +222,13 @@ https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 #EXTINF:-1 tvg-id="SonyBBCEarth.in@HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/32_254.png" group-title="English Infotainment",Sony BBC Earth HD (HD) [India-geo]
 https://cloudplay-sonyliv.pages.dev/bbcearthhd.m3u8
 
-# ---- Kids (India, multi-language audio incl. Malayalam) ----
-#EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="Kids (India)",Sony Yay! (1080p) [India-geo]
+# ---- Kids (India — Malayalam audio available) ----
+#EXTINF:-1 tvg-id="KochuTV.in@SD" tvg-logo="https://sund-images.sunnxt.com/194348/960x540_KochuTV_194348_9777cbfd-685b-4e06-a7cc-f2902c1874e8.jpg" group-title="Kids (India)",Kochu TV (576p) [Geo-locked]
+https://live.dinesh29.com.np/stream/jiotvplus/kochutv/master.m3u8
+#EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="Kids (India)",Sony Yay! (1080p) [Malayalam audio, India-geo]
 https://cloudplay-sonyliv.pages.dev/yay.m3u8
+#EXTINF:-1 tvg-id="ETVBalBharat.in@SD" tvg-logo="https://i.imgur.com/zsTxPV9.png" group-title="Kids (India)",ETV Bal Bharat (576p) [Malayalam audio, India-geo]
+http://103.182.170.32:8888/play/a022
 
 # ---- Sports (India, multi-language audio incl. Malayalam) ----
 #EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png" group-title="Sports (India)",Sony Sports Ten 1 HD (1080p) [India-geo]
